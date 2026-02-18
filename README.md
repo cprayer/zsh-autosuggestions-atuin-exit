@@ -13,20 +13,6 @@ Click to play (opens on asciinema.org):
 
 [![asciicast](https://asciinema.org/a/dBNgHjtxR4JucbQl.svg)](https://asciinema.org/a/dBNgHjtxR4JucbQl?autoplay=1)
 
-Re-upload and update the ID if you ever replace the cast:
-
-```sh
-asciinema upload --server-url https://asciinema.org demo/autosuggest-success-failure.cast
-```
-
-Play it locally:
-
-```sh
-asciinema play demo/autosuggest-success-failure.cast
-```
-
-Note: GitHub README doesn't run the interactive player inline, so the link opens the player page.
-
 ## Why
 
 When you mistype a command once, `zsh-autosuggestions` can keep suggesting that same command.
@@ -47,7 +33,7 @@ So you can notice "this suggestion failed last time" before accepting it.
 
 ## Requirements
 
-- zsh
+- `zsh`
 - `zsh-autosuggestions`
 - `atuin`
 
@@ -66,11 +52,11 @@ source /path/to/zsh-autosuggestions-atuin-exit/zsh-autosuggestions-atuin-exit.pl
 
 ### Oh My Zsh
 
-Clone into `$ZSH_CUSTOM/plugins`:
+Clone into your Oh My Zsh custom plugins directory:
 
 ```sh
-git clone https://github.com/YOURNAME/zsh-autosuggestions-atuin-exit \
-  "$ZSH_CUSTOM/plugins/zsh-autosuggestions-atuin-exit"
+git clone https://github.com/cprayer/zsh-autosuggestions-atuin-exit \
+  "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-autosuggestions-atuin-exit"
 ```
 
 Then add to `~/.zshrc`:
