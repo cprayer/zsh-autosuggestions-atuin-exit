@@ -89,12 +89,30 @@ typeset -g _ATUIN_AUTOSUGGEST_FAILURE_STYLE='fg=#a06a6a'
 
 The `fg=#rrggbb` values are RGB hex colors.
 
-## Backwards-compatible filename
+## Demo (asciinema)
 
-If you were sourcing the old filename, it still works:
+This repo includes a short asciinema recording showing:
 
-- `zsh-autosuggestions-atuin-status.plugin.zsh` (shim)
-- `zsh-autosuggestions-atuin-exit.plugin.zsh` (real plugin)
+- a suggestion colored as success (exit = 0)
+- a suggestion colored as failure (exit != 0)
+
+Click to play (opens on asciinema.org):
+
+[![asciicast](https://asciinema.org/a/dBNgHjtxR4JucbQl.svg)](https://asciinema.org/a/dBNgHjtxR4JucbQl?autoplay=1)
+
+Re-upload and update the ID if you ever replace the cast:
+
+```sh
+asciinema upload --server-url https://asciinema.org demo/autosuggest-success-failure.cast
+```
+
+Play it locally:
+
+```sh
+asciinema play demo/autosuggest-success-failure.cast
+```
+
+Note: GitHub README doesn't run the interactive player inline, so the link opens the player page.
 
 ## Tests
 
