@@ -2,6 +2,31 @@
 
 Color `zsh-autosuggestions` suggestions based on the last recorded exit status from `atuin`.
 
+## Demo (asciinema)
+
+This repo includes a short asciinema recording showing:
+
+- a suggestion colored as success (exit = 0)
+- a suggestion colored as failure (exit != 0)
+
+Click to play (opens on asciinema.org):
+
+[![asciicast](https://asciinema.org/a/dBNgHjtxR4JucbQl.svg)](https://asciinema.org/a/dBNgHjtxR4JucbQl?autoplay=1)
+
+Re-upload and update the ID if you ever replace the cast:
+
+```sh
+asciinema upload --server-url https://asciinema.org demo/autosuggest-success-failure.cast
+```
+
+Play it locally:
+
+```sh
+asciinema play demo/autosuggest-success-failure.cast
+```
+
+Note: GitHub README doesn't run the interactive player inline, so the link opens the player page.
+
 ## Why
 
 When you mistype a command once, `zsh-autosuggestions` can keep suggesting that same command.
@@ -56,20 +81,6 @@ plugins=(... zsh-autosuggestions zsh-autosuggestions-atuin-exit ...)
 
 Make sure `zsh-autosuggestions` is loaded before this plugin.
 
-### zinit
-
-```zsh
-zinit light zsh-users/zsh-autosuggestions
-zinit light YOURNAME/zsh-autosuggestions-atuin-exit
-```
-
-### Antigen
-
-```zsh
-antigen bundle zsh-users/zsh-autosuggestions
-antigen bundle YOURNAME/zsh-autosuggestions-atuin-exit
-```
-
 ## Configuration
 
 Optional flag (off by default):
@@ -88,31 +99,6 @@ typeset -g _ATUIN_AUTOSUGGEST_FAILURE_STYLE='fg=#a06a6a'
 ```
 
 The `fg=#rrggbb` values are RGB hex colors.
-
-## Demo (asciinema)
-
-This repo includes a short asciinema recording showing:
-
-- a suggestion colored as success (exit = 0)
-- a suggestion colored as failure (exit != 0)
-
-Click to play (opens on asciinema.org):
-
-[![asciicast](https://asciinema.org/a/dBNgHjtxR4JucbQl.svg)](https://asciinema.org/a/dBNgHjtxR4JucbQl?autoplay=1)
-
-Re-upload and update the ID if you ever replace the cast:
-
-```sh
-asciinema upload --server-url https://asciinema.org demo/autosuggest-success-failure.cast
-```
-
-Play it locally:
-
-```sh
-asciinema play demo/autosuggest-success-failure.cast
-```
-
-Note: GitHub README doesn't run the interactive player inline, so the link opens the player page.
 
 ## Tests
 
